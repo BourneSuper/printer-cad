@@ -1,5 +1,7 @@
 # PrinterCAD
 
+<img src="./log-256x256.png" alt="图片描述" width="250" style="float: left; margin-right: 15px; margin-bottom: 10px;" />
+
 **CAD-grade precision, right inside Blender's Edit Mode.**
 
 PrinterCAD isn't traditional CAD, yet it handles traditional CAD tasks effortlessly.
@@ -13,11 +15,11 @@ Beginners get guardrails; experienced users get efficiency.
 Ideal for 3D-printed parts — brackets, enclosures, jigs, replacements — and for any mesh that has to *fit*.
 
 
----
+
 
 ## Demo and Usage
 
-
+[Click to watch demo video](https://youtu.be/Mr3lSi9BSow).
 ---
 
 ## Install
