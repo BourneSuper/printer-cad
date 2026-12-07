@@ -1,6 +1,8 @@
 # PrinterCAD
 
-<img src="./log-256x256.png" alt="图片描述" width="250" style="float: left; margin-right: 15px; margin-bottom: 10px;" />**CAD-grade precision, right inside Blender's Edit Mode.**
+<img src="./log-256x256.png" alt="图片描述" width="100" style="float: left; margin-right: 15px; margin-bottom: 10px;" />
+
+**CAD-grade precision, right inside Blender's Edit Mode.**
 
 PrinterCAD isn't traditional CAD, yet it handles traditional CAD tasks effortlessly.
 
